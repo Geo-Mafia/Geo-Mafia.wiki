@@ -24,11 +24,17 @@ getKilled();
 takeSnapshot();
 openSnapshot();
 
+list<playerIDs> seePeopleInBubble();
+
 openChat(chat);
 sendChatMessage(chat, message);
 receiveChat(chat, message);
 
 voteForExecution(player);
+
+#### Notes
+
+This is assuming the code for the UI will access the usernames from the game after given the player IDs to display them
 
 ## Civilian
 
@@ -43,4 +49,4 @@ int totalKillCount;
 
 ### Functions
 
-killPlayer(Civilian player);
+killPlayer(playerID);
