@@ -1,6 +1,5 @@
-# Geo Mafia
-* [Home][home]
-* [Documentation][docs]
+[[Home]][home]
+[[Documentation]][docs]
 
 [[Home]]
 
