@@ -11,10 +11,13 @@ The game class will be storing all general information about the game, such as p
 boolean gameActive();
 
 Time currentGameTime;
+
 Time gameLength;
 
 hashTable<Player id, player> players;
+
 hashTable<location, snapshot> Snapshots;
+
 hashTable<chatID, chat> chats;
 
 Map gameMap;
@@ -22,11 +25,13 @@ Map gameMap;
 ### Constructors
 
 Game(gameLength);
+
 Game(playerList, gameLength);
 
 ### Functions
 
 startGame();
+
 endGame();
 
 #### Notes
