@@ -9,8 +9,11 @@ This design documentation will lay out the classes we will be using, the major d
 ### Data
 
 int userID;
+
 string username;
+
 coordinate location;
+
 
 boolean alive;
 
@@ -21,13 +24,17 @@ userID should be utilized by all player tracking functions. The username should 
 ### Functions
 
 getKilled();
+
 takeSnapshot();
+
 openSnapshot();
 
 list<playerIDs> seePeopleInBubble();
 
 openChat(chat);
+
 sendChatMessage(chat, message);
+
 receiveChat(chat, message);
 
 voteForExecution(player);
@@ -45,6 +52,7 @@ For now, we have not identified any extra functions or data the civilian class n
 ### Data
 
 int dailyKillCount;
+
 int totalKillCount;
 
 ### Functions
