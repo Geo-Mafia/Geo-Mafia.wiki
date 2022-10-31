@@ -8,16 +8,39 @@ This design documentation will lay out the classes we will be using, the major d
 
 ### Data
 
+int userID;
+string username;
+coordinate location;
+
+boolean alive;
+
+#### Notes:
+
+userID should be utilized by all player tracking functions. The username should only be for display during game.
+
 ### Functions
+
+getKilled();
+takeSnapshot();
+openSnapshot();
+
+openChat(chat);
+sendChatMessage(chat, message);
+receiveChat(chat, message);
+
+voteForExecution(player);
 
 ## Civilian
 
-### Data
-
-### Functions
+For now, we have not identified any extra functions or data the civilian class needs, but we are leaving it here in case that changes. However, in current implementation it will mean nothing apart from separating them from serial killers.
 
 ## SerialKiller
 
 ### Data
 
+int dailyKillCount;
+int totalKillCount;
+
 ### Functions
+
+killPlayer(Civilian player);
