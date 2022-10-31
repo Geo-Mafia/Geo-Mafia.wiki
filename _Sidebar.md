@@ -1,2 +1,6 @@
-[Home](https://github.com/Geo-Mafia/Geo-Mafia/wiki)
-[Documentation](https://github.com/Geo-Mafia/Geo-Mafia/wiki/Documentation)
+# Geo Mafia
+* [Home][home]
+* [Documentation][docs]
+
+[home]: https://github.com/Geo-Mafia/Geo-Mafia/wiki
+[docs]: https://github.com/Geo-Mafia/Geo-Mafia/wiki/Documentation
