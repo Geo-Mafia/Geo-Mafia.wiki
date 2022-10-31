@@ -31,12 +31,15 @@ Game(playerList, gameLength);
 ### Functions
 
 //activates the game, sets a random number of players to be serial killers and creates a general chat
+
 startGame();
 
 //sets game to inactive and handles all end conditions
+
 endGame();
 
 //Returns total civilians/SK base on true for civilian or false for serial killer
+
 int countRole(boolean civilian);
 
 #### Notes
