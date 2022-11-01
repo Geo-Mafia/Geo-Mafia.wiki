@@ -1,1 +1,1 @@
-* [10-30-22](https://github.com/Geo-Mafia/Geo-Mafia/wiki/Weekly-Meeting-10-30-22)
+* [10-30-22](https://github.com/Geo-Mafia/Geo-Mafia/wiki/Weekly-Meeting-October-30th,-2022)
