@@ -8,7 +8,7 @@ The game class will be storing all general information about the game, such as p
 
 ### Data
 
-boolean gameActive();
+boolean gameActive;
 
 Time currentGameTime;
 
