@@ -16,7 +16,7 @@ Time gameLength;
 
 hashTable<Player id, player> players;
 
-hashTable<location, snapshot> Snapshots;
+hashTable<snapshotID, snapshot> Snapshots;
 
 hashTable<chatID, chat> chats;
 
