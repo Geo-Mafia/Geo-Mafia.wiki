@@ -24,9 +24,9 @@ Map gameMap;
 
 ### Constructors
 
-Game(endDate);
+Game(endDate, gameMap);
 
-Game(playerList, endDate);
+Game(playerList, endDate, gameMap);
 
 ### Functions
 
