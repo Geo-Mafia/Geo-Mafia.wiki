@@ -10,9 +10,9 @@ The game class will be storing all general information about the game, such as p
 
 boolean gameActive;
 
-Time currentGameTime;
+Date currentGameTime;
 
-Time gameLength;
+Date endDate;
 
 hashTable<Player id, player> players;
 
@@ -24,9 +24,9 @@ Map gameMap;
 
 ### Constructors
 
-Game(gameLength);
+Game(endDate);
 
-Game(playerList, gameLength);
+Game(playerList, endDate);
 
 ### Functions
 
