@@ -40,7 +40,11 @@ endGame();
 
 //Returns total civilians/SK base on true for civilian or false for serial killer
 
+int getPlayerCount();
+
 int countRole(boolean civilian);
+
+int fractionRole(boolean civilian);
 
 #### Notes
 
