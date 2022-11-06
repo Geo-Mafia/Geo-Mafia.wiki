@@ -1,17 +1,17 @@
 # Map Classes
 
 ## Bubble Data
-    id;
+id;
 
-    x_lb;
+x_lb;
 
-    x_ub;
+x_ub;
 
-    y_lb;
+y_lb;
 
-    y_ub;
+y_ub;
 
-    List;
+List;
 
 ## Functions
  init_bubble(); //initializes bubble
