@@ -12,4 +12,6 @@ This is a list of all documentation pages in the wiki.
 
 [Player Classes](https://github.com/Geo-Mafia/Geo-Mafia/wiki/Player-Classes-Design-Documentation)
 
+[Map Class](https://github.com/Geo-Mafia/Geo-Mafia/wiki/Map-Class)
+
 ## Back End
