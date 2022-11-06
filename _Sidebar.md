@@ -1,7 +1,7 @@
 # Pages
 * [Home][home]
 * [Documentation][docs]
-* [Weekly Meetings][wms]
+* [Meetings Notes][wms]
 
 [home]: https://github.com/Geo-Mafia/Geo-Mafia/wiki
 [docs]: https://github.com/Geo-Mafia/Geo-Mafia/wiki/Documentation
