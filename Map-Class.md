@@ -16,13 +16,13 @@ List;
 ## Functions
  init_bubble(); //initializes bubble
 
- addPlayer(); //adds Player to our 'List'
+ addPlayer(); //adds Player to our `List`
 
- removePlayer(); // remove Player to our 'List'
+ removePlayer(); // remove Player to our `List`
 
- inBubble(); // checks if the Player is in the 'Bubble'
+ inBubble(); // checks if the Player is in the `Bubble`
 
- returnPlayers(); // at the moment returns the 'Player' list in the 'Bubble'. Will hopefully only display username
+ returnPlayers(); // at the moment returns the `Player` list in the `Bubble`. Will hopefully only display username
 
 
 ## Notes
