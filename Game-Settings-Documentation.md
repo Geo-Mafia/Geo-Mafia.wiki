@@ -19,7 +19,7 @@ safeLength: number (minutes) [Default:  1/3 of dayCycle] //Cannot be longer than
 voteLength: number (minutes) [Default: 1 hour] //Cannot be longer than safeLength
 
 //both of these are 
-cycleStartTime: number (minutes after local midnight) [Default: 4 AM]
+cycleStartTime: number (minutes after local midnight) [Default: 4 AM]\
 voteTime: number [Default: 16 hours] //the minute after game start
 
 //daily kills allowed\
