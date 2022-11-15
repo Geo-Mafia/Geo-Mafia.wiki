@@ -24,7 +24,7 @@ voteTime: number (minutes after local midnight) [Default: 8 PM] //the minute aft
 
 //daily kills allowed\
 maxSoloKill: int [Default: 1]\
-maxGlobalKill: int [Default: undefined]
+maxGlobalKill: int [Default: Infinity]
 
 ## Methods
 
