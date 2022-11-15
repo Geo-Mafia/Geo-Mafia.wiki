@@ -10,7 +10,7 @@ scheduledEnd: boolean [Default: true] //if the game ends at an end time\
 wipeOutNeeded: boolean [Default: true] //if true, game ends when all civilians are dead. Otherwise ends when killers have majority\
 startSafe: boolean [Default: true] //have a safe zone up until the game cycle starts
 
-civKillerRatio: number (decimal) [Default: 0.2]\
+percentKiller: number (decimal) [Default: 0.2]\
 minPlayers: number (int) [Default 5] //Cannot be lower than 5
 
 gameLength: number (minutes) [Default: 1 week]\
